@@ -28,7 +28,7 @@
     "email": "bubkoo.wy@gmail.com"
   },
   "devDependencies": {
-    "rimraf": "6.1.5",
+    "rimraf": "6.1.6",
     "terser": "5.51.4"
   },
   "engines": {
