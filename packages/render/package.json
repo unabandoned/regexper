@@ -6,15 +6,13 @@
   "module": "es/index.js",
   "types": "lib/index.d.ts",
   "files": [
-    "dist",
     "es",
-    "lib",
-    "src"
+    "lib"
   ],
   "scripts": {
     "clean": "rimraf es lib",
     "build:style": "node scripts/build-style.js",
-    "build:esm": "tsc --module esnext --outDir ./es",
+    "build:esm": "tsc --module esnext --declaration false --outDir ./es",
     "build:cjs": "tsc --module commonjs --outDir ./lib",
     "build": "npm run clean && npm run build:style && npm run build:cjs && npm run build:esm",
     "pretest": "npm run build",

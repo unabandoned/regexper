@@ -12,7 +12,6 @@
       "DOM",
       "ES2020"
     ],
-    "sourceMap": true,
     "declaration": true,
     "skipLibCheck": true,
     "esModuleInterop": true,
