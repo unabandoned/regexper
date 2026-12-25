@@ -7,7 +7,7 @@ jobs:
   ci:
     permissions:
       contents: read
-    uses: unabandoned/.github/.github/workflows/reusable-ci.yml@3acf3ec80d4af6838ddc20095ef61d1c276a6328 # v1.3.16
+    uses: unabandoned/.github/.github/workflows/reusable-ci.yml@627e5e96c3c68f525cbfffafc795acb587418b05 # v1.3.18
     with:
       node-versions: '[22, 24]'
       # The published files are generated — canopy compiles the grammar and tsc
