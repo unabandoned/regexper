@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.0.3](https://github.com/unabandoned/regexper/compare/regexper-render-v1.0.2...regexper-render-v1.0.3) (2026-12-25)
+
+
+### Dependencies & maintenance
+
+* ship only runtime files from the renderer ([#41](https://github.com/unabandoned/regexper/issues/41)) ([ef7f646](https://github.com/unabandoned/regexper/commit/ef7f646f37c917867679db56a405eea10f3b6b79))
+
 ## [1.0.2](https://github.com/unabandoned/regexper/compare/regexper-render-v1.0.1...regexper-render-v1.0.2) (2026-10-03)
 
 

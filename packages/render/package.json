@@ -1,6 +1,6 @@
 {
   "name": "@unabandoned/regexper-render",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "Visualize a regular expression with a railroad diagram",
   "main": "lib/index.js",
   "module": "es/index.js",
