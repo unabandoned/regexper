@@ -37,13 +37,13 @@ jobs:
         with:
           node-version: 26
           registry-url: https://registry.npmjs.org
-      # OIDC trusted publishing requires npm >= 11.5.1.
-      - run: npm install -g npm@latest
+      # OIDC trusted publishing requires npm >= 11.5.1, which Node 26 already
+      # bundles. npm@latest would be an unpinned package beside the credentials.
 
       # Everything these packages publish is generated — the grammar through
       # canopy, es/ and lib/ through tsc — and `npm publish --ignore-scripts`
       # never runs prepare, so the tarballs would otherwise be empty.
-      - run: npm install
+      - run: npm ci
       - run: npm run build
 
       - name: Publish the workspaces the registry is missing
