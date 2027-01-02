@@ -42,7 +42,7 @@
   "devDependencies": {
     "@svgdotjs/svg.js": "3.2.13",
     "rimraf": "6.1.7",
-    "svgdom": "0.1.31",
+    "svgdom": "0.1.33",
     "typescript": "7.1.2"
   },
   "engines": {
